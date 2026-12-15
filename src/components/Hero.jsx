@@ -6,7 +6,7 @@ export const Hero = () => {
         <div className="hero-copy">
           <p className="hero-kicker">Computer Science student &amp; developer</p>
           <h1 className="hero-title" id="hero-title">
-            Humphrey <span>Heavenlight</span>
+            Humphrey <span>Mchau</span>
           </h1>
           <p className="hero-role">Curious about software. Focused on what&apos;s next.</p>
           <p className="hero-description">

@@ -1,12 +1,12 @@
 import myLogo from '../assets/h2mlogo.jpeg';
 
-const footerLinks = [
-  { label: 'About', href: '#about' },
-  { label: 'Education', href: '#education' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Contact', href: '#contact' },
-];
+// const footerLinks = [
+//   { label: 'About', href: '#about' },
+//   { label: 'Education', href: '#education' },
+//   { label: 'Skills', href: '#skills' },
+//   { label: 'Projects', href: '#projects' },
+//   { label: 'Contact', href: '#contact' },
+// ];
 
 const copyrightYear = new Date().getFullYear();
 
