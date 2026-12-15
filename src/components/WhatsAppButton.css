@@ -1,0 +1,85 @@
+.whatsapp-button {
+  position: fixed;
+  z-index: 30;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: grid;
+  width: 3.5rem;
+  height: 3.5rem;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 28%);
+  border-radius: 50%;
+  background: #25d366;
+  box-shadow: 0 8px 22px rgb(11 31 58 / 20%), 0 4px 12px rgb(37 211 102 / 22%);
+  color: #fff;
+  transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.whatsapp-button:hover {
+  transform: translateY(-3px);
+  background: #20c45e;
+  box-shadow: 0 11px 26px rgb(11 31 58 / 24%), 0 5px 16px rgb(37 211 102 / 30%);
+}
+
+.whatsapp-button:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.whatsapp-button svg {
+  width: 1.85rem;
+  height: 1.85rem;
+}
+
+.whatsapp-tooltip {
+  position: absolute;
+  right: calc(100% + 0.75rem);
+  top: 50%;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(0.3rem, -50%);
+  transition: opacity 160ms ease, transform 160ms ease, visibility 160ms ease;
+  visibility: hidden;
+  white-space: nowrap;
+}
+
+.whatsapp-button:hover .whatsapp-tooltip,
+.whatsapp-button:focus-visible .whatsapp-tooltip {
+  opacity: 1;
+  transform: translate(0, -50%);
+  visibility: visible;
+}
+
+@media (max-width: 480px) {
+  .whatsapp-button {
+    right: max(0.85rem, env(safe-area-inset-right));
+    bottom: max(0.85rem, env(safe-area-inset-bottom));
+    width: 3.25rem;
+    height: 3.25rem;
+  }
+
+  .whatsapp-button svg {
+    width: 1.7rem;
+    height: 1.7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-button,
+  .whatsapp-tooltip {
+    transition: none;
+  }
+
+  .whatsapp-button:hover,
+  .whatsapp-button:active {
+    transform: none;
+  }
+}

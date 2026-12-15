@@ -7,6 +7,7 @@ import { Projects } from './components/Projects';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { Preloader } from './components/Preloader';
+import { WhatsAppButton } from './components/WhatsAppButton';
 
 export const App = () => {
   const [theme, setTheme] = useState(() => (
@@ -144,6 +145,7 @@ export const App = () => {
           <Contact />
         </main>
         <Footer />
+        <WhatsAppButton />
       </div>
       {showPreloader && (
         <Preloader
