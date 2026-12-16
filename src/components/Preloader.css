@@ -29,7 +29,7 @@
   display: block;
   border: 1px solid transparent;
   border-radius: 50%;
-  animation: preloader-rotate 5.5s linear infinite;
+  animation: preloader-rotate 12s linear infinite;
   will-change: transform;
 }
 
@@ -45,7 +45,7 @@
   inset: 11%;
   border-top-color: rgb(96 165 250 / 72%);
   border-left-color: rgb(37 99 235 / 42%);
-  animation-duration: 8s;
+  animation-duration: 12s;
   animation-direction: reverse;
 }
 
@@ -68,8 +68,9 @@
   width: 79%;
   height: 79%;
   object-fit: contain;
-  animation: preloader-breathe 3.4s ease-in-out infinite;
+  animation: preloader-breathe 9.4s ease-in-out infinite;
   will-change: transform;
+  border-radius: 50%;
 }
 
 @keyframes preloader-rotate {
