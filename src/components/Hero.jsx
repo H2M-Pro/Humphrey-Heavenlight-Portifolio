@@ -19,7 +19,7 @@ export const Hero = () => {
             <a className="btn btn-primary" href="#projects">
               Explore projects <span aria-hidden="true">→</span>
             </a>
-            {/* <a className="btn btn-outline" href="#contact">Contact me</a> */}
+            <a className="btn btn-outline" href="#contact">Contact me</a>
             <DownloadCV />
           </div>
         </div>
